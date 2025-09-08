@@ -1,0 +1,90 @@
+1. Arithmetic Operators
+
+Work on numeric types (int, float, complex).
+
+Operator	Meaning	Example (a=10,b=3)	Result
++	        Addition	      a + b	     13
+-	        Subtraction	      a - b	     7
+*	        Multiplication	  a * b	     30
+/	        Division	      a / b	     3 (int div)
+%	        Modulus	          a % b	     1
+
+
+
+2. Relational (Comparison) Operators
+
+Return bool.
+
+Operator	Meaning	                 Example
+==	         Equal	                 a == b
+!=	         Not equal	             a != b
+<	         Less than	             a < b
+>	         Greater than	         a > b
+<=	         Less than or equal	     a <= b
+>=	         Greater than or equal	 a >= b
+
+
+3. Logical Operators
+
+Work on bool.
+
+Operator 	Meaning	   Example
+&&	         AND	   a && b
+`	               	    `
+!	         NOT	   !a
+||           OR        a || b   
+
+
+4. Bitwise Operators
+Work on integers at the bit level.
+
+Operator	Meaning	           Example (a=6 (0110), b=3 (0011))	Result
+&	         AND	              a & b = 2 (0010)	
+`	        `	OR	                                        `a
+^	        XOR	                  a ^ b = 5 (0101)	
+&^	        AND NOT (bit clear)   a &^ b = 4 (0100)	
+<<	        Left shift	          a << 1 = 12 (1100)	
+>>	        Right shift	          a >> 1 = 3 (0011)
+
+
+5. Assignment Operators
+
+Shortcut for updating variables.
+
+Operator	Meaning	           Example	            Equivalent
+=	        Assign          	x = 5	
++=	        Add and assign	    x += 3	            x = x+3
+-=	        Subtract assign	    x -= 3	            x = x-3
+*=	        Multiply assign	    x *= 3	            x = x*3
+/=	        Divide assign	    x /= 3	            x = x/3
+%=	        Modulus assign	    x %= 3	            x = x%3
+&=	        Bitwise AND assign	x &= 2	            x = x&2
+`	        =`	                Bitwise OR assign	`x
+^=	        Bitwise XOR assign	x ^= 2	            x = x^2
+&^=	        Bit clear assign	x &^= 2	            x = x&^2
+<<=	        Left shift assign	x <<= 1	            x = x<<1
+>>=	        Right shift assign	x >>= 1	            x = x>>1
+
+
+6. Increment / Decrement
+
+x++ → increase by 1
+x-- → decrease by 1
+⚠️ These are statements only (not expressions) → cannot do y = x++.
+
+
+7. Other Special Operators
+
+Address-of (&)
+x := 10
+fmt.Println(&x) // memory address
+
+
+Dereference (*)
+p := &x
+fmt.Println(*p) // 10
+
+
+Channel Operators (concurrency)
+Send: ch <- val
+Receive: val := <-ch
